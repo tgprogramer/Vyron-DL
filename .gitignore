@@ -1,0 +1,29 @@
+# Android build outputs
+build/
+*/build/
+.gradle/
+.idea/
+*.apk
+*.aab
+*.aar
+*.so
+
+# Signing keys and credentials
+*.jks
+*.keystore
+*.p12
+*.pfx
+key.properties
+local.properties
+.env
+.env.*
+google-services.json
+credentials.json
+secrets/
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+.DS_Store
+Thumbs.db
